@@ -16,16 +16,16 @@ public abstract class Sensor implements Estadisticas, Serializable {
     private String codigo;
     private String nombre;
     private String unidad;
-    private double valorMaximo;
     private double valorMinimo;
+    private double valorMaximo;
     private ArrayList<Medicion> mediciones;
 
-    public Sensor(String codigo, String nombre, String unidad, double valorMaximo, double valorMinimo) {
+    public Sensor(String codigo, String nombre, String unidad, double valorMinimo, double valorMaximo) {
         this.codigo = codigo;
         this.nombre = nombre;
         this.unidad = unidad;
-        this.valorMaximo = valorMaximo;
         this.valorMinimo = valorMinimo;
+        this.valorMaximo = valorMaximo;
         this.mediciones = new ArrayList<>();
     }
     
@@ -111,7 +111,7 @@ public abstract class Sensor implements Estadisticas, Serializable {
     }
     
     public String generarEstado(double valor){
-        
+       
         if(valor < valorMinimo){
             return "BAJO";
         }

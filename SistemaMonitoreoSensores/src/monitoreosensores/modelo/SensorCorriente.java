@@ -10,7 +10,7 @@ package monitoreosensores.modelo;
  */
 public class SensorCorriente extends Sensor{
 
-    public SensorCorriente(String codigo, String nombre, double valorMaximo, double valorMinimo){
+    public SensorCorriente(String codigo, String nombre, double valorMinimo, double valorMaximo){
         super(codigo, nombre, "I", valorMinimo, valorMaximo);
     }
 
