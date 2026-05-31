@@ -164,6 +164,6 @@ PROYECTO-FINAL-POO/
 
 Hugo Caniza
 
-Universidad Nacional de Asuncion
-Facultad de Ingenieria
+Universidad Nacional de Asuncion  
+Facultad de Ingenieria  
 Programacion Orientada a Objetos
