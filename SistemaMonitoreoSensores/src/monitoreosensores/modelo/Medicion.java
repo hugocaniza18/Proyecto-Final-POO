@@ -6,11 +6,14 @@ package monitoreosensores.modelo;
 
 import java.io.Serializable;
 import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 /**
  *
  * @author User
  */
 public class Medicion implements Serializable {
+    
+    private static final long serialVersionUID = 1L;
     
     private double valor;
     private LocalDateTime fechaHora;
@@ -30,6 +33,8 @@ public class Medicion implements Serializable {
 
     @Override
     public String toString() {
-        return "Valor: " + valor + " | Fecha y hora: " + fechaHora;
+        DateTimeFormatter formato = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss");
+        
+        return "Valor: " + String.format("%.2f", valor) + " | Fecha y hora: " + fechaHora.format(formato);
     }
 }

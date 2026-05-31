@@ -12,7 +12,7 @@ public class SensorPersonalizado extends Sensor{
 
     private String tipoPersonalizado;
 
-    public SensorPersonalizado(String codigo, String nombre, String unidad, String tipoPersonalizado, double valorMinimo, double valorMaximo){
+    public SensorPersonalizado(String codigo, String nombre, String tipoPersonalizado, String unidad, double valorMinimo, double valorMaximo){
         
         super(codigo, nombre, unidad, valorMinimo, valorMaximo);
         

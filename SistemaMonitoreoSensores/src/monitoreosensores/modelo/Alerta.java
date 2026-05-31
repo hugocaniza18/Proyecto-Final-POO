@@ -12,6 +12,8 @@ import java.io.Serializable;
  */
 public class Alerta implements Serializable{
     
+    private static final long serialVersionUID = 1L;
+    
     private Sensor sensor;
     private Medicion medicion;
     private String mensaje;
@@ -46,6 +48,6 @@ public class Alerta implements Serializable{
         return "ALERTA [" + tipoAlerta + "] "
                 + mensaje
                 + " | Sensor: " + sensor.getNombre()
-                + " | Valor: " + medicion.getValor();
+                + " | Valor: " + String.format("%.2f", medicion.getValor()) + " " + sensor.getUnidad();
     }
 }

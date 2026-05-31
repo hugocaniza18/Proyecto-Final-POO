@@ -13,6 +13,8 @@ import java.util.ArrayList;
  */
 public abstract class Sensor implements Estadisticas, Serializable {
     
+    private static final long serialVersionIUD = 1L;
+    
     private String codigo;
     private String nombre;
     private String unidad;
@@ -110,6 +112,20 @@ public abstract class Sensor implements Estadisticas, Serializable {
         return mediciones.get(mediciones.size() - 1);
     }
     
+    public String obtenerHistorialMediciones(){
+        
+        if(mediciones.isEmpty()){
+            return "No hay mediciones registradas";
+        }
+        
+        String historial = "Historial de mediciones del sensor: " + nombre + "\n\n";
+        
+        for(Medicion medicion : mediciones){
+            historial += medicion + "\n";
+        }
+        return historial;
+    }
+    
     public String generarEstado(double valor){
        
         if(valor < valorMinimo){
@@ -168,6 +184,6 @@ public abstract class Sensor implements Estadisticas, Serializable {
     @Override
     public String toString(){
 
-        return "Sensor: " + nombre + " | Tipo: " + obtenerTipo() + " | Unidad: " + unidad;
+        return codigo + " - " + nombre + " ( " + obtenerTipo() + " ) ";
     }
 }
