@@ -111,19 +111,29 @@ uml/
 
 ## Capturas del sistema
 
-Las capturas de funcionamiento se encuentran en:
+### Interfaz principal
 
-```text
-capturas/
-```
+![Interfaz principal](capturas/interfaz_principal.png)
 
-Capturas incluidas:
+### Sensor registrado
 
-* interfaz_principal.png
-* sensores_registrados.png
-* mediciones.png
-* alertas.png
-* estadisticas.png
+![Sensor registrado](capturas/sensor_registrado.png)
+
+### Estadísticas
+
+![Estadísticas](capturas/estadisticas.png)
+
+### Mediciones
+
+![Mediciones](capturas/mediciones.png)
+
+### Alertas
+
+![Alertas](capturas/alertas.png)
+
+### Sensores registrados
+
+![Sensores registrados](capturas/sensores_registrados.png)
 
 ---
 
